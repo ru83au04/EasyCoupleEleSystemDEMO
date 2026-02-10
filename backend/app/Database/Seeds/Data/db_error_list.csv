@@ -1,0 +1,1143 @@
+operating_system
+0000,TaskTiming,W,"仿真任務在指定時間內沒有被召喚,軟件重啟"
+0001,S/WReset,W,"GE CB監控電路觸發,軟件重啟"
+0002,IllegalInt,W,非法中斷
+0003,CanTxFull,W,CAN通訊不能發送訊息
+0004,CanBusOff,F,"轎廂CAN通訊故障,檢查CAN終端接線及CAN線是否太接近會引致干擾的裝置"
+0006,StackCheck,F,"檢測到堆疊錯誤,軟件重啟"
+0007,SCNError,F,"錯誤軟件,訂購新的和正確的軟件"
+0008,TimerSync,F,"內部軟件定時器沒有正確更新,軟件重啟"
+0009,TaskFail,F,"應用軟件運行錯誤,軟件重啟"
+0010,DrvCommErr,F,CAN通訊線沒有接到驅動器
+0011,SpbCommErr,W,CAN通訊線沒有接到維修控制板SPB
+0012,PowerOn,I,控制板已上電
+0013,EventFail,W,不使用
+0014,PowerOffOn,I,瞬間斷電
+0015,SpuriousInt,W,"出現虛假的中斷,只會因差劣的軟件運行才發生"
+0016,S/WRestart,W,未知原因復位
+0017,TraceError,F,事件跟踪緩衝器數值錯誤
+0018,BadE2P,W,"在反射I/O時發現不同地址,例如IO0032及IO3000,檢查相關I/Os"
+0019,MissedLvInt,F,LV1和LV2訊號丟失
+0020,RemoteReset,I,系統被EliteService專家重置
+0021,TimeAdjust,I,時鐘已通過維修工具被修改
+0022,TimeSummer,I,時鐘已調整至夏令時間
+0023,TimeWinter,I,時鐘已調整至冬令時間
+0024,TimeNotSet,W,時鐘尚未設定
+0025,ExternReset,W,外置監控電路導致重啟
+0026,TimeNmsAdj,E,時鐘被NMS調整過
+0027,PowerReturn,I,ARO後電源回復正常
+0028,CcanSndFail,W,發送至轎廂CAN訊息故障
+0029,CcanPubFail,W,公佈轎廂CAN訊息故障
+0030,CCanError,W,"檢測到轎廂CAN受干擾,檢查終端接線及屏蔽"
+0031,GcanTxFull,W,群控CAN訊息未能發送
+0032,GcanBusOff,F,群控CAN通訊故障
+0033,GcanSndFail,W,發送至群控CAN訊息故障
+0034,GcanPubFail,W,公佈群控CAN訊息故障
+0035,GCanError,W,"檢測到群控CAN受干擾,檢查終端接線及屏蔽"
+0036,GwCommErr,W,Gateway通訊故障
+0037,TimeFault,W,"實時時鐘故障,已重新重置為01-01-2004,可用M-1-3-8-1調整日期和時間"
+0038,TimeNms>1h,W,NMS及控制器之間的時間同步超過1h
+0039,ZKIPDiv0,W,在ZKIP鑒證時有不成立的結果
+0040,CarioComErr,F,"CARIO板沒有CAN通訊,檢查終端接線及屏蔽"
+0042,TimAdjByRTC,I,GE CB的時鐘被RTC調整過
+operational_control
+0100,OpModeNAV,F,"OCSS因驅動器故障不可用,該故障在檢修後 的復位運行之前也會出現"
+0101,EPOshutd.,W,"電梯在EPO模式中不能運行,例如被轉為 ERO,其他電梯則可以復位"
+0102,OpModeDTC,W,"門在規定時間內不能完全關閉(DCL、DFC或DW或GDS訊號丟失)"
+0103,OpModeDTO,F,門在規定時間內不能完全打開(DOL訊號丟失)
+0104,OpModeDCP,W,"轎廂在規定時間內未能響應召喚(例如門被手動打開)"
+0106,PDSactive,I,Partition門開關斷開
+0107,DSbypass,F,"在消防員服務中因DisableDoorSwitch Relays(DDSR繼電器)故障"
+0108,EECbypass,F,"在消防員服務中因Disable Emergency Exit CContactRelay(DEMERC繼電器)故障"
+0109,StuckDCB,F,前門關門 按鈕一直動作
+0110,StuckRDCB,F,後門關門 按鈕一直動作
+0111,StuckCB,I,轎廂內召 按鈕一直動作
+0112,StuckHB,I,大廳外呼 按鈕一直動作
+0113,NoCarLight,F,轎廂照明 故障
+0114,OLD>30s,E,電梯超載 超過 30秒
+0115,LNS>30s,E,電梯滿載 超過 30秒
+0116,COR>2min,E,電梯嘗試 校正位置超過 2分鐘
+0117,INI>2min,E,恢復供電 後電梯復位超過 2分鐘
+0118,PRK>2min,E,電梯進行 停泊運行超過 2分鐘
+0119,WCO>5min,E,電梯進行 聯控失效操作超過 5分鐘
+0120,NOR>5min,E,電梯以正 常運行超過 5分鐘
+0121,OpModeARO,F,由於停電 啟動自動救援操作 或由 O FT啟動
+0122,SP:en.Feat!,I,"EFO、EPO、CLR或 HBP其中一項功能在 E2PROM已經策劃,但維修控制板 SPB未啟動"
+0123,NAV>30s,E,"電梯處於 NAV模式超過 30秒,這事件只會當系統是在 NAV中,但不是因為 OOS障礙才會被記錄"
+0124,StuckWDCB,F,前輪椅關 門按鈕一直動作
+0126,EEQFActive,I,通過外部 系統檢測到地震爆 發
+0127,EQOR>Time,W,"地震操作 EQO重啟已生效 , 但4分10秒內電梯仍未到達最近的樓層"
+0128,EQORHi-gal,I,"強度地震操作 EQO重啟已生效 , 但10秒內電梯仍未到達最近的樓層"
+0129,EQARStart,I,EQAR在輕度地震操作 EQO後啟動
+0130,EQARAbort,W,"除輕度 EQAR由於 EFO、EFS、PFO或其他地震感應器(除輕度外)而中斷"
+0131,EQARFail,F,"完成一般地震操作 EQO後60秒 EQAR仍被驅動器禁止"
+0132,EQAROK,I,"完成層到層、頂至底及底至頂的臨時維修檢查後,容許電梯回復正常操作"
+0133,EQAR>Time,W,"自從 EQAR 後在指定時間內沒進行過 EQAR維修檢查"
+0134,OpModeEQO,I,發生地震
+0135,EventRFS,I,"檢測到在指定時間內所選擇(最多3件)的事件,並發出 RFS警告"
+motion_control
+0200,DrvPosInval,W,"驅動器將位置設定為無效,導致復位運行"
+0201,Correct.Run,I,"INS或NAV後曾進行復位運行"
+0202,/ESinFR,W,快車運行時 ES安全訊號開路
+0203,/ESinSR,W,減速運行時 ES安全訊號開路
+0204,TCI/EROon,I,"TCI或ERO動作,或RSL沒有30VDC或損壞"
+0205,SE-Fault,F,"因丟失SE訊號轎廂不能啟動,檢查門鎖迴路"
+0206,OTSactive,F,OTS油溫過高輸入已生效
+0207,DDP inFR,F,在快車運行期間檢測不到井道訊號 (DZ丟失)
+0208,DDP inSR,F,"減速運行時間比3P時間長,即檢測不到停車訊號"
+0209,DDP inRS,F,"救援運行時間比3P時間長,即檢測不到停車訊號"
+0210,/DZinNST,F,停車時DZ訊號丟失
+0211,/DFCinFR,W,快車運行中安全迴路中斷或門被斷開
+0212,/DFCinSR,W,減速運行中安全迴路中斷或門被斷開
+0213,DrvPrepErr,W,期待驅動器發出Prepare To Run
+0214,DrvStuckPtr,W,驅動器狀態一直為Prepare To Run
+0215,DrvStuckRtr,W,驅動器狀態一直為Ready To Run(NoAb)
+0216,DrvBrakeErr,F,制動器沒有打開
+0217,DrvCreepErr,F,驅動器爬行時間太長
+0218,DrvShutdown,F,"驅動器關閉,應查看驅動器的事件記錄"
+0219,DrvStartErr,F,
+0220,DrvService,W,"驅動器發出RFS-REM維修要求,需查看事件找出原因"
+0221,DrvStopErr,F,"驅動器應該是運行的時候卻被檢測到停止,為避免阻塞,復位運行啟動"
+0222,TH-Fault,W,"連至1TH在DBR的熱敏觸點打開,驅動器關閉並等待冷卻"
+0223,2TH-Fault,F,"連至2TH的其中一對熱敏觸點打開"
+0224,DrvEndRun,F,驅動器不能終止運行
+0225,110VACdead,F,110 VAC電源中斷達到5秒
+0226,LS-fault,F,參閱閃爍訊息註解
+0227,110VacOffOn,F,"110 VAC故障,但在完全停電之前恢復"
+0228,1LS+2LSon,F,"1LS和2LS同時動作,檢查位置參考的電源"
+0229,ACSopert,F,參閱閃爍訊息註解 (ACD Fault)
+0230,TCI AdrChk,F,"TCI IO地址不正確,不允許設定為00-0和01-0"
+0231,DrvSCErr,F,"ADO已啟動,同時情況容許開始ADO運行,但Drive Speed Check訊號未啟動容許這運行,檢查CAN接線"
+0232,UCMWelded,F,"UCM繼電器粘著,檢查硬件"
+0233,PowerSave,I,驅動器的節能功能將電源關閉
+0234,UCMDetect,F,檢測到不受控的運行UCM-TYP=1、2或3
+0235,ABL Abort,W,"提前打開制動器功能被禁止,因為在制動器打開10秒後門還沒有完全關閉"
+0236,LearnRun,I,OVF20驅動器開始了井道位置學習運行
+0237,/DWinFR,W,廳門在快車運行中被打開
+0238,/DWinSR,W,廳門在減速運行中被打開
+0239,/ESwitch,E,"按下TES或PES之前沒有檢測到/DWinFR或/DW in SR事件,如在進入井道之前檢測到/DW in FR或/DW in SR事件,進入井道步驟就"
+0240,/DW>5min,E,"DW訊號丟失超過5分鐘,但沒有檢測到HAD或DTC"
+0241,/DFC>5min,E,"DFC訊號丟失超過5分鐘,但沒有檢測到HAD或DTC"
+0242,ETSCFault,F,終站緊急停車線路故障
+0243,ETSCBlock,F,ETSD故障後系統被終止及禁止繼續運行
+0244,SE-Fault,F,"2nd StartEnable二次啟動允許開路"
+0245,/UIB/DIBFR,W,"接到UIB或DIB的安全迴路在電梯加速或恆速時斷開"
+0246,/UIB/DIBSR,W,接到UIB或DIB的安全迴路在電梯減速時斷開
+0247,NoUIBDIB,F,"安全迴路在UIB及UID斷開超過5分鐘,如電梯有設置少越程(OHLOW),檢查KS接點"
+0248,ESWiring,F,"ES安全電路錯誤(沒有串聯底坑急停開關)
+-- 檢查安全迴路接線,迴路接通後需要按
+off/on清除故障
+-- 對於GCS 22 2 MR L, SP功能『工具–Safety
+Wiring』必須執行"
+0249,SAFWiring,F,"SAF安全迴路錯誤(DS和GS沒有串聯)
+-- 檢查安全迴路接線,迴路接通後需要完成門
+操作或打開層門清除故障
+-- 對於GCS 22 2 MR L, SP功能『工具–Safety
+Wiring』必須執行"
+0250,6LS-TYP!,W,"GE CB 的 6LS-TYP參數和驅動器的6LS-TYP參數不同
+-- 檢查GEC B的6LS-TYP參數
+-- 檢查MCB3/MCB3x/GDCB的6LS-TYP參數"
+0251,DrvOverHeat,F,"從CAN通訊線接收到驅動器過熱訊號,檢查 GDCB事件"
+0252,UCMCommErr,F,"GECB與 UCM板的 CAN通訊故障,檢查 GECB與 UCM板的 CAN接線"
+0253,FSORlyErr,F,"檢測到前門 SO繼電器不一致
+-- 檢查前門 SO繼電器
+-- 檢查IO FDZ(1195)、FSO(1197)及 CHK_SO(1196)"
+0254,RSORlyErr,F,不使用
+0255,NoRLV/ABL,F,"在 UCM-EN系統中再平層時出現故障,在出現故障該層將禁止再平層操作,其他樓層則可以有再平層"
+0256,EtsdCommErr,F,"驅動器期望的ET_SS1–4訊息在3秒鐘內接收不到,檢查CAN接線和CANLEDs"
+0257,EtsdBlock,F,"用簧管開關作為ETSD監察功能檢測到故障,原因是ET_P1-4訊號和在開門區期望的訊號不符合,或在運行時,ET_P1-4訊號和期望的不符合,或與設定數據不符合,檢查繼電器和數據設定"
+0258,/UIB/DIBET,W,"如 ET_P1及 ET_P2所顯示,安全迴路在 ETSD區域首階段的DFC和 UIB/DIB之間斷開
+-- 檢查驅動器ETSD的參數設定,ET PSpe% Duty及 ETP2Spe% Duty
+-- 確定 ET_P1-4感應器的調節位置"
+0259,LateET_S2/4,W,"由 ASCB控制的ET_S2及/或ET_S4, 在電梯減速時和GE CB控制的ET_S1及/或ET_S3比較打開得太遲,應檢查ASCB的設定"
+0260,LS2oper.,F,"只適用於液壓控制櫃, 8LSS2輸入生效"
+0261,PLS1active,F,PLS1輸入生效
+0262,Mot.Vlvtim,F,電機控制閥門受阻
+0263,DZmissed,W,"檢測到UIS和DIS但沒有DZ,這情況應該是其中一隻LV繼電器損壞"
+0264,J-Relay,F,"LCB_IIC板檢測到3相輸入電源故障,缺相或錯相"
+0265,brake-fault,F,"制動器失去電流或液壓電梯在運行中失去制動油閥電流"
+0267,LSVF-W:/DR,F,LSVF-W驅動器匯報出現故障 (驅動器未準備好 )
+0268,LSVF-W:/SC,F,"在減速時電梯速度過高無法進行提前開門或再平層,提前開門和再平層因此被禁止"
+0269,LSVF-W:P-ON,F,LSVF-W驅動器電源接通
+0270,OPlost,F,"OVF10驅動器關掉OP訊號以宣佈驅動故障,檢查OVF10的故障記錄"
+0271,BTING3rd,I,經過3次嘗試 BTI結果仍然不理想
+0272,BTIOK3rd,I,BTI結果在第3次嘗試時令人滿意
+0273,BTIFault,I,BTI不能使用或已停止
+0274,UCMProtF,I,"UCM安全閥(RSL 1304輸出)無法制停下行的電梯,有可能是RSLI/O1304-1304的接線故障"
+0275,CR-FSOFit,W,"在兩層之或無必要的樓層檢測到為COR救援而設的輔加前門位置參考PRS的實在地址"
+0276,CR-RSOFit,W,"在兩層之或無必要的樓層檢測到為COR救援而設的輔加後門位置參考PRS的實在地址"
+0277,/MDinFR,W,"電梯運行減速或恆速期間,安全迴路在MD/AES斷開"
+0278,/MDinSR,W,"電梯運行減速期間,安全迴路在MD/AES斷開"
+0279,/MD>5min,F,"MD/AES訊號丟失超過5分鐘,但檢測不到HAD及DTC"
+0281,MPD,F,電動機保護裝置生效
+0282,/SCOinFR,W,"電梯運行減速或恆速期間,安全迴路在SCOOUT斷開"
+0283,/SCOinSR,W,"電梯運行減速或恆速期間,安全迴路在SCOOUT斷開"
+0284,NoSCO,F,"安全迴路在SCOOUT斷開超過5分鐘,如電梯有設置少越程(OHLOW),檢查KS接點"
+0285,/SCOETSD,W,"如ET_P1及ET_P2所顯示,安全迴路在ETSD區域首階段的DFC和SCOOUT之間斷開
+-- 檢查驅動器ETSD的設定,ETPSpe% Duty ETSD及ETP2Spe%Duty
+-- 確定ET_P1-4感應器的調節位置"
+0286,MroDriHeavy,I,"在MRO操作,電梯向終端頂層救援運行"
+0287,BSRFault,F,"制動器繼電器受阻,參閱閃爍訊息註解BSR/RRFlt"
+0288,CORCount,F,"太多連續的復位運行,經驗4-5次不成功的復位運行,GECB會禁止再運行,檢查1LV/2LV感應器,檢查DZ-TYP參數"
+0289,No48Vdc,F,"電源供應中斷超過5秒,這事件只會當48VDC中斷同時控制沒有電源"
+0290,48VdcOffOn,F,48VDC電源供應在完全終斷前重新恢復
+door_control
+0300,DBP:dfc_SE,F,"設有提前開門的系統,在開門過程中或完全開門狀態時,發現門鎖電路不動作"
+0301,DCL in[],F,IDCL在開門到位時仍處於高電位
+0302,DoorBridge,F,"DW或DFC在上一個開關門過程中為高電位,說明安全迴路被短接或門鎖旁路錯誤,這故障在切斷電源後仍會記憶
+-- 要清除故障,將電梯轉為ERO再轉回NOR,
+電梯會自動運行到有故障的樓層及開門
+-- 如上述方法不成功,執行DCS運行"
+0303,DB-Fault,F,參閱閃爍訊息註解DB-Fault
+0304,DOL:alw.on,F,"門全關時DOL動作,當供給門機電源的保險絲溶斷或DOS輸入沒有編程時也會出現這故障,在系統啟動後40秒內不記錄這故障"
+0305,DCSS-5Err,F,不使用
+0306,Hwy Access,F,廳門打開或轎門被短路
+0307,RDOL:alw.on,F,"門全關時RDO L動作,當供給門機電源的保險絲溶斷或RDOS輸入沒有編程時也會出現這故障,在系統啟動後40秒內不記錄這故障"
+0308,DOORsync,F,多站通訊同步故障
+0309,DOORadr.,F,多站通訊不使用訊息源
+0310,FDOORchk,F,多站通訊前門校驗錯誤
+0311,RDOORchk,F,多站通訊後門校驗錯誤
+0312,FDOORTout,F,多站通訊前門通訊逾時 ( >200 ms )
+0313,RDOORTout,F,多站通訊後門通訊逾時 ( >200 ms )
+0314,GDSnoPull,F,GDS繼電器不吸合
+0315,GDSnoDrop,F,GDS繼電器不釋放
+0316,NoDCSrun,E,"DCS運行必須執行,參閱閃爍訊息註解start DCS!"
+0317,ExtLVErr,F,"在開門區以外,外開門區感應器X1 LV或X2 LV仍然生效"
+0318,SP:en.DBP!,I,"提前開門ADO或/和再平層RLV必須由SP菜單激活"
+0319,FGSMerror,F,前門GSM輸入錯誤
+0320,RGSMerror,F,後門GSM輸入錯誤
+0321,FDOORstuck,W,前門不斷重開
+0322,RDOORstuck,W,後門不斷重開
+0323,FDOOR/Deen,W,"用PowerSaveMode切斷動力後,前門不能保持關閉"
+0324,RDOOR/Deen,W,"用PowerSaveMode切斷動力後,後門不能保持關閉"
+0325,PHD:F1ON!,F,不使用
+0326,PHD:F2ON!,F,不使用
+0327,PHD:F3ON!,F,不使用
+0328,PHD:F4ON!,F,不使用
+0329,PHD:R1ON!,F,不使用
+0330,PHD:R2ON!,F,不使用
+0331,PHD:R3ON!,F,不使用
+0332,PHD:R4ON!,F,不使用
+0333,PHD:Invalid,I,不使用
+0334,KS-Lfault,F,參閱閃爍訊息註解KS-Lfault
+0335,xAPSfault,F,參閱閃爍訊息註解APSfault
+signaling
+0400,RSL parity,W,同一遙控通訊線上有兩個相同的站地址
+0401,RSL sync,W,"遙控通訊同步錯誤,需檢查通訊線是否短路"
+0402,RSL reinit,F,"RSL驅動器收到故障,RSL重新啟動"
+0403,RSL Fail,F,"應用程式偵察到RSL不工作,軟件重啟"
+0404,RSL Hrtbeat,F,"RSL偵察到應用程式不工作,軟件重啟"
+0405,RSL Board,F,遙控站通訊板不匹配
+0406,GroupRSL,F,群控遙控通訊RSL故障
+0407,RSL Warning,W,RSL驅動器檢測到內部故障並已自動修復
+0408,RvCparity,W,"有兩個相同地址的遙控站接到CAR IO板的遙控通訊線上"
+group
+0500,RNG1msg,W,DDuplex/Triplexring數據錯誤
+0501,RNG1time,W,"在指定時間內沒有收到來自環路中其他電梯的訊息"
+0502,RNG1sio,W,Duplex/Triplexring框架錯誤
+0503,RNG1tx,W,在指定時間內環路訊息不能發送
+0504,RNG1rxoff,W,"在指定時間內接收不到訊息,也檢測不到NOBREAK"
+0505,RNG1reset,W,RINGS服務正在重新初始化
+0506,DESoffline,F,DES不在系統中
+0507,GCBoffline,F,GCB不在系統中
+0508,GCBfail,F,"在Compass系統中,初級GCB發生故障,次級GCB正在使用,檢查GCB板"
+0509,DEKoffline,F,DEK板停止發送脈衝
+0510,DEKstuckBut,W,DEK匯報鍵盤有按鈕粘著
+system
+0600,SPB-Alert,W,"維修控制板檢測到故障妨礙SPB和SDI的手動
+救援操作,可能的原因有:
+--SDI的編碼器故障
+--SPB上的E2PROM存儲器故障
+--SPB沒有電池或電池故障
+同時按SPB上的REB+DDO來檢測故障原因"
+0601,SPB:TempHTS,W,檢修控制板SPB檢測到溫度過高
+0602,LwssService,W,"秤重系統發出RFS-REM維修要求,參閱LWSS的事件記錄找出原因"
+0603,AroService,W,"ARO子系統發出RFS-REM維修要求,參閱ARO子系統的事件記錄找出原因"
+0604,S/WChanged,I,"更新軟件後的資訊性事件,記錄會自動清除,無需任何行動"
+0605,UpdateS/W!,W,"子系統軟件曾更新,需要安裝新的GECB軟件"
+0606,SpbService,W,"檢修控制板SPB發出RFS-REM維修要求,參閱SPB的事件記錄找出原因"
+0607,/TUM1,F,TUM1運行到頂層後丟失或停車時生效
+0608,/TUM2,F,TUM2運行到頂層後丟失或停車時生效
+0609,/TDM,F,TDM運行到最底層後丟失或停車時生效
+0610,/TUPS,F,運行中TUPS訊號丟失
+0611,/TDPS,F,運行中TDPS訊號丟失
+0612,SOSup,F,安全鉗動作開關向上動作
+0613,SOSdown,F,安全鉗動作開關向下動作
+0614,PRBBBatLow,W,"PRBB板上電池微弱,切斷主電源後,電池只能提供10分鐘電力"
+0615,PCBCerti,W,"只適用於韓國,直至指定期限過去,都沒有利用OE KPD A執行PCB認證,為了應用這功能,應由OE KPD A設定"
+0616,C-Circuit,F,"只適用於MCS310,C-線路無法正常工作"
+0617,RBU-Selftst,F,"夾繩器自身測試失敗(即超過5秒),禁止運行直至轉為TCI/ERO"
+0618,RBU-Fault,F,"夾繩器檢測到超速,禁止運行直至轉為TCI/ERO"
+0619,HWY-TYP,F,參閱閃爍訊息註解LOPITcfg
+0626,DeepBattery,F,"LVA開關或Evolux:深度放電保護將OCB關斷以保護電池(電壓<40VDC)"
+0627,LowBatwait,F,LVA開關或Evolux:實施電池充電
+0628,NoPowerWait,F,LVA開關或Evolux:停電期間BatRun逾時
+0629,HighBatWait,F,"LVA開關:電池電壓超過70VAC,實施電池放電"
+0630,OverBat,F,"LVA開關:高電壓保護即將關斷OCB以保護電池(電壓>75VDC)"
+0631,E2PMapped,I,"由E2TB提供的LCBII/TCBCE2Prom數據繪製到GECB的版面"
+rescue
+0701,SPmissing,F,"結點護衛檢測不到 SP在 CAN通訊線中,檢查SP的 CAN_OKLED及 GECB與 SP之間的 CAN接線"
+0702,BCBmissing,F,"結點護衛檢測不到1st BCB在 CAN通訊線中,檢查 LV PB/BCB_II的 CAN_OKLED及 GECB與 LV PB/BCB_II之間的 CAN接線"
+0703,BcbIoFail,F,"接收不到每秒輸入狀態或輸出指令沒有得到確認,CAN通訊是否超載或 LV PB/BCB_II損壞"
+0704,BcbHwFail,F,"BCB顯示 EE PROM故障,更換 LV PB/BCB_II"
+0705,xBcbSwFail,F,"BCB顯示工作計時故障,查閱次碼『 x』,根據次碼更換 LV PB/BCB_II"
+0706,EncoderFail,F,"正常運行時救援編碼器沒有輸出,檢查救援編碼器接線,更換編碼器或 GECB_II"
+0707,OCBfail,F,"OCB輔助接點接線錯誤,檢查OCB接線,檢查GECB_II輸入"
+0708,Overspeed,W,"救援編碼器的反饋速度比正常速度高15%,OS接點或安全鉗可能已動作,MRO被禁止,將OS復位,檢查編碼器/速度參數"
+0709,MRO_BRK,F,"檢測到制動器接線錯誤:在停車時,MRO_BRK輸入為高電位,表示制動器會在MRO時不期然地打開,檢查制動器的MRO_BRK輸入和接線,切勿執行MRO!!!"
+0710,NoBattery,F,"1st BCB沒有救援電池,檢查RPS和電池"
+0711,BatTempErr,W,"由於溫度異常,1st BCB顯示電池無法充電,檢查電池溫度感應器"
+0712,BatFault,F,"1st BCB顯示電池充電故障或電池損壞,更換電池"
+0713,NoBatSignal,F,"1st BCB沒有充電器訊息,可能是BCB損壞或沒有充電電源,更換 LV PB/BCB_II"
+0714,LowBattery,I,"1st BCB電池電壓過低,驅動器無法執行 ARO或 MRO,將電池充電或更換"
+0715,BatCharged,I,"1st BCB顯示電池已完成充電"
+0716,BatPower,I,"由於沒有主電源,1st BCB由電池供電"
+0717,NormalPower,I,"1st BCB由主電源供電操作"
+0718,xMroAborted,W,"由驅動器執行 MRO的嘗試中斷,詳細資料需查閱次碼『 x』"
+0719,No3runNoAro,I,"沒有主電源,但仍可運行 3次 ARO"
+0720,AroStarted,I,"ARO已啟動"
+0721,xAroAborted,W,"OCS ARO操作模式終止,例如因INS、逾時、位置錯誤或驅動器故障,如沒有錄得其他故障,故障應由驅動器引發"
+0722,AroFinished,I,"ARO操作程序完成"
+0723,AroNoDrive,F,"開始ARO後驅動器沒有通訊,檢查驅動器和RR繼電器及BCB_II之間接線"
+0724,AroTimeout,W,"ARO操作時轎廂在5分鐘內還未到目標層站並開門"
+0725,NoPreferDir,F,"在ARO或MRO時,驅動沒有方向輸出,檢查驅動器的CAN通訊接線"
+0726,BothDirFail,F,"有變頻器在MRO操作時電梯上下都不能移動,檢查救援編碼器和變頻器"
+0727,DrvLineFail,W,"驅動器顯示電源故障"
+0728,/RRI_IN,F,"ARO或MRO操作時收不到RR繼電器的反饋訊號"
+0729,/ARO_IN,F,"ARO或MRO操作時收不到ARO繼電器的反饋訊號"
+0730,MroWithDrv,I,"有變頻器的MRO操作已啟動"
+0731,MroWithoutDrv,I,"無變頻器的MRO操作已啟動"
+0733,NoBattery2,F,"2nd BCB沒有救援電池,檢查RPS2和電池"
+0734,Bat2TempErr,W,"由於溫度異常,2nd BCB顯示電池無法充電,檢查電池溫度感應器"
+0735,Bat2Fault,F,"2nd BCB顯示電池充電故障或電池損壞,更換電池"
+0736,NoBat2Signal,F,"2nd BCB沒有充電器訊息,可能是BCB損壞或沒有充電電源,更換LV PB(EXT D)/BCB_II(PS RB)"
+0737,LowBattery2,I,"2nd BCB電池電壓過低,驅動器無法執行ARO或MRO,將電池充電或更換"
+0738,BatCharged2,I,"2nd BCB顯示電池已完成充電"
+0739,Bcb2Missing,F,"結點護衛檢測不到2nd BCB在CAN通訊線中,檢查LV PB(EXT D)/BCB_II(PS RB)的CAN_OKLED及GECB與LV PB(EXT D)/BCB_II(PS RB)之間的CAN接線"
+0740,Bcb1IoFail,F,"接收不到每秒輸入狀態或輸出指令沒有確認,CAN通訊是否超載或LV PB(EXT D)/BCB_II(PS RB)損壞"
+0741,Bcb2HwFail,F,"2nd BCB顯示EE PROM故障,更換LV PB(EXT D)/BCB_II(PS RB)"
+0742,Bcb2Volt,F,"2nd BCB檢測到230V轉為48VDC整流器電壓過高"
+0743,Bcb2VFail,F,"由於2nd LV PB持續產生過高電壓,它的230V轉為48VDC整流器被關斷,檢查LV PB(EXT D)"
+0744,Bcb2Volt,F,"2nd BCB檢測到230V轉為48VDC整流器電壓過高"
+0745,Bcb2VFail,F,"由於2nd LV PB持續產生過高電壓,它的230V轉為48VDC整流器被關斷,檢查LV PB(EXT D)"
+information_events
+000,poweron,I,驅動器已上電
+001,Newrun,I,新的運行已啟動
+002,Spare,I,不使用
+003,Stackwarn,W,堆疊超出限制
+004,PowerDown,I,硬件中的電源故障訊號已啟動
+005,ExternFLASH,W,GDCB上的FLASH記憶體故障
+006,ExternRAM,I,GDCB上的RAM記憶體故障
+007,OMUpresent,I,有效OMU已插在驅動器的OMU阜
+008,OMUprohibit,I,"電梯處於機頂檢修 TCI模式, OMU升級操作不允許,將電梯執行ERO運行後可消除"
+009,ManualMode,I,驅動器處於手動模式
+010,B_Mode,I,"只適用於InterfaceType=2或3,同時AROType=2或3,驅動器接收到自動應急疏散電池櫃的B-MODE訊號"
+011,BatteryMode,I,"只適用於InterfaceType=1,驅動器處於電池ARO-EN模式,由48VDC電池供電操作,驅動器收到來自SPB3的SpbMode訊號"
+012,LearnRunREQ,I,"只適用於InterfaceType=1,驅動器內的層高表錯誤,需要重新進行井道位置學習運行"
+013,ResetDSP,I,DSP被維修工具用M-2-5重設
+015,AutoTunMode,I,驅動器處於自動檢校 (AutoTune)模式
+016,Earthquake,I,"只適用於 JISFunction0/1=1
+地震模式,這模式由MCSS復位訊號引發"
+017,BlockCleard,I,障礙情況被維修工具或CAN訊息清除
+018,ALWA_CONVRGD,I,ALWA被會聚為固定的 gain和 offset
+019,ALWA_Error,I,ALWA出現計算錯誤
+020,ALWA_Reset,I,"ALWA被經計算後自動或被維修工具重置,gain和offset分別重置到1及0"
+021,ALWA_DIVERGD,I,ALWA計算無法會聚
+022,EQARClear,I,"只適用於 JISFunction0/1=1,EQAR模式被清除"
+023,AROHlthChk,I,"驅動器收到由MCSS或維修工具M-4-5-5ARO檢查要求,如驅動器接納便會記錄 024AROActive並嘗試進行檢查,要求只會在 IDLE或沒有 ARO故障才會被接納"
+024,AROActive,I,"驅動器接納ARO檢查,記錄 024AROActive並嘗試進行檢查"
+025,ARUTypeMis,I,"ARU類型選擇錯誤,主要是 ARORelease?1/2被設定為 1但有兩種硬件裝置,系統只會開始 ARO操作前才會進行檢查,請檢查以下參數設定:
+Interface=3,NSAA的ARU
+AROType=4,NSAA的ARU
+ARORelease?1/2,ARU1時=1,ARU2時=2"
+026,UCMinRun,I,"只適用於InterfaceType=1及UCM-ENon/off=1,
+723 UCMinRun、724 UCMinSlide或725 UCMBrkBlock的障礙已解除"
+027,TempIs0,I,"只適用於 DriveType是 416G,驅動器檢測到溫度低於 1°C,當熱敏電阻開路,便會出現這訊息"
+028,DownloadEn,I,下載參數的功能已啟動
+self_commissioning_events
+050,KP_Negative,E,"在 KP測試中,電壓或電流為 0或負數"
+051,KP_NotConv,E,KP測試沒有會聚到累加限額內
+052,KI_Negative,E,"在 KI測試中,電壓或電流為 0或負數"
+053,KI_NotConv,E,KI測試沒有會聚到累加限額內
+054,LSIG_Negative,E,"在 LSIG測試中,電壓或電流為 0或負數"
+055,RTCr_Negative,E,"在 RTCREAL測試中,電壓或電流為 0或負數"
+056,RTCr_NotCnv,E,RTCREAL測試沒有會聚到累加限額內
+057,SWEEP_Negative,E,"在 SWEEP KP測試中,電壓或電流為 0或負數"
+058,RTC_Negative,E,"在 RTC測試中,電壓或電流為 0或負數"
+059,RTC_IsZero,E,"由於RTCIMAGINIT測試的結果是 0,RTC無法運算"
+060,RTC_Negative,E,"在 RTCIMAGCOMPUTE測試中,電壓或電流為 0或負數"
+061,RTC_NotConv,E,RTCIMAGCOMPUTE測試沒有會聚
+062,ID&V_Diverge,E,IMAG及 ITORQ測試出現分歧
+063,NoOpPoint,E,IMAG及 ITORQ測試沒有會聚到累加限額內
+064,Imag_DevRtd,E,IMAG測試結果超出驅動器額定電流
+065,WrongDirect,E,電梯的運行方向和測試要求的相反
+066,PTRTimeout,E,"測試逾時,等候PTR"
+067,CarNtEmpty,E,轎廂並非測試所要求的空載
+068,FTRTC!conv,E,RTC微調測試 (RTC內環 )沒有會聚到累加限額內
+069,FTnotconv,E,"RTC微調測試 (RTC主外環 )沒有會聚到累加限額內"
+070,FTID!conv,E,RTC微調測試 (IMAG內環 )沒有會聚到累加限額內
+071,FTItq!comp,E,微調RTCItorque力矩運算錯誤
+072,Ineria!conv,E,Ineria慣性測試沒有會聚到累加限額內
+073,Runtooshrt,E,"運行距離太短,不符合測試要求最短的距離"
+074,DriveFault,E,在自我測試中驅動器發生故障
+075,DriveSAS,E,在自我測試中驅動器停止及關閉
+076,ID/IQdivrge,-,保留
+077,RTCrReal<0,W,在 RTCr測試中實際阻抗為負數
+079,KpRTRFault,E,"KP測試逾時,等候PTR"
+inverter_current_faults
+100,Inv SW Oct,E,"逆變器電流超過容許限值
+可能的原因及解決方法：-- 電機相序不正確，修改參數Motor Phase 0/1-- 電動機相電線短路，檢查電動機接線-- 故障限值可以臨時調整參數Inv I Limit %
+只適用於只適用於Interface Type=0或1
+OCT(A)=DriveIullscale*InvILimit%*0.9*1.05
+(DriveIfullscale: 40280A, 404110A)
+只適用於只適用於 InterfaceType=2或 3
+OCT(A)=DriveIullscale*InvILimit%*0.9*1.25"
+101,InvIImbal,E4,"電動機三相總電流超過滿額的 10%
+可能的原因及解決方法:
+-- 接地錯誤,檢查電動機接線沒有接地
+-- 訊號雜訊,需按佈線指引佈線"
+102,InvIdError,E4,"逆變器電流調節器電流超過容許限值
+可能的原因及解決方法:
+-- 電流調節器沒有正確地調節,檢查電動機的參
+數有否正確設定"
+103,InvIqError,E4,"逆變器電流調節器電流超過容許限值
+可能的原因及解決方法:
+-- 電流調節器沒有正確地調節,檢查電動機的參
+數有否正確設定"
+104,InvIxOffst,E,"逆變器的相電流偏移超過滿額的 5%
+可能的原因及解決方法:
+-- 電路損壞,更換變頻器 (如果故障長期存在 )"
+105,InvIyOffst,E,"逆變器的相電流偏移超過滿額的 5%
+可能的原因及解決方法:
+-- 電路損壞,更換變頻器 (如果故障長期存在 )"
+106,InvIzOffst,E,"逆變器的相電流偏移超過滿額的 5%
+可能的原因及解決方法:
+-- 電路損壞,更換變頻器 (如果故障長期存在 )"
+107,InvGateFlt,E4,"DriveType是 25A時不適用,檢測到 IGBT閘極電源故障
+可能的原因及解決方法:
+-- 閘極損壞或閘極電源短路,更換變頻器 (如果故障長期存在 )"
+108,InvHWOct,E4,"DriveType是 25A時不適用
+60AV.2驅動器,動力部份檢測到故障並將離散輸
+入ERR1/INV_FLT:P1-12送往GDCB,由於輸入由
+HWOvercurrent和 HWOvervoltage故障共用,
+量度所得出直流母線的電壓用作分辨他們
+-- 直流母線電壓低於指定限值,便記錄這故障
+-- 直流母線電壓高於指定限值,便記錄 116Inv
+HWOvt故障
+除 25A以外的其他驅動器,逆變器電流超過指定
+值由硬件檢測ERR1/INV_FLT:P1-12送往GDCB;
+這故障顯示電動機電流過大或 IGBT有短路電流,
+所有PWM控制立即停止
+可能的原因及解決方法:
+-- 電機相序不正確,檢查參數MotorPhase0/1
+-- 電機接線短路,檢查接線
+-- 硬件損壞,例如 IGBT短路,更換變頻器 (如果故障長期存在 )"
+109,Overload,E4,"驅動器過載,驅動器以電動機額定電流運行超過
+容許的時間,可能的原因及解決方法:
+-- 嚴重的井道摩擦,檢查制動器有否拖行或井道障礙
+-- 驅動器功率不足,確認系統慣量參數設置
+-- 故障最低限值可通過調整參數 Overloadsec、
+RatedmtrIArms及RatedAccIPU,但最大調
+整幅度不能超過 10%"
+110,DriveLimit,W,變頻器正以額定電流限值運行
+111,NoIdfdbk,E4,"在電梯開始運行的勵磁階段,變頻器檢測到逆變
+器電流反饋錯誤
+可能的原因及解決方法:
+-- 電動機相電線開路,檢查電動機接線
+-- 電流感應器故障,需退回維修"
+112,NoIqfdbk,E4,"在電梯開始運行的勵磁階段,變頻器檢測到逆變
+器電流反饋錯誤
+可能的原因及解決方法:
+-- 電動機相電線開路,檢查電動機接線
+-- 電流感應器故障,需退回維修"
+113,InvIPMflt,E4,"只適用於DriveType是 25A或LCRD,檢測到逆變器 IPM故障,可能的原因及解決方法:
+--IPM閘極損壞或電源供應器短路,更換驅動器
+(如果故障長期存在 )
+-- 電動機相序錯誤,修改參數MotorPhase0/1
+-- 電機接線短路,檢查接線"
+114,CurrOvrload,E4,不使用 (只適用於非能源再生驅動器 )
+115,BrkChopErr,E4,不使用 (只適用於非能源再生驅動器 )
+116,InvHWOvt,E4,"只適用於 60AV.2驅動器,電源部分檢測到故障並
+啟動GDCB的離散輸入訊號 (ERR1/INV_FLT:P1-12),由於這輸入是與 HWOvercurrent及 HW
+Overvoltage故障共用,需用 DCbusvoltage直流線電壓來分別
+-- 如果直流線上的電壓超過指定的最低限額,則出現這故障
+-- 如果直流線上的電壓低於指定的最低限額,108 Inv HW Oct故障會出現"
+117,InvPfaiFlt,E4,"只適用於 60A/120A/160AV.2及 20A/30A/40AV2.1及30A/40AV.2.2驅動器
+當變頻器在靜止狀態仍檢測到逆變器有PWM活動(當 S1和 S2繼電器趺出時)
+-- 進入靜止狀態後 2秒,逆變器的 PWM驅動器仍然運作
+-- 或進入靜止狀態後 4秒,PF_IGBT:P1-13訊號為低電位,表示即使當時應該是關斷的,但IGBT電源供應仍然運作
+可能的原因及解決方法:
+閘極驅動器或電源供應器損壞,更換驅動器 (如果
+故障長期存在 )"
+118,OverloadDec,D4,"只適用於 JISFunction0/1=1
+請參閱 109Overload",,
+119,DesatErr,E4,通過硬件檢測到逆變器電流和整流器電流超過指定水平
+120,OutputCur,-,保留UltraDrive使用,,
+121,SR1Err,E4,"只適用於 JISFunction0/1=1和DriveType=428或460
+當逆變器運行中 SR1關閉,逆變器輸出線至 SR1-OFF斷開
+可能的原因及解決方法:
+-- 檢查 SR1繼電器接線及P5-5和GDCB之間接線"
+converter_current_faults
+200,CnvSWOct,E4,"整流器電流超過限值,可能的原因及解決方法:
+-- 硬件故障,檢查驅動器
+-- 故障限值可暫時調整參數CnvILimit%
+-- 當InterfaceType=0 或1 ,Oct(A)=DriveIIfullscale*CnvILimit%*0.9*1.05
+-- 當InterfaceType=2 或3 ,Oct(A)=DriveIfullscale*CnvILimit%*0.9*1.25
+fullscale*CnvILimit%*0.9*1.25"
+201,CnvIdError,E4,"整流器電流超過滿額的 30%
+可能的原因和解決的方法:
+-- 電流調節器沒有正確地調整,檢查參數是否設
+定正確 (參閱參數CnvCustom0/1)"
+202,CnvIqError,E4,"整流器電流超過滿額的 30%
+可能的原因和解決的方法:
+-- 電流調節器沒有正確地調整,檢查參數是否設
+定正確 (參閱參數CnvCustom0/1)"
+205,CnvGateFlt,E,"當DriveType是25A則不適用,檢測到整流器IGBT閘極供電電壓故障
+可能的原因及解決方法:
+--IGBT閘極供電器損壞或短路,更換驅動器 (如
+果故障長期存在 )"
+206,CnvHWOct,E4,"當DriveType是25A則不適用,通過硬體檢查,
+檢測到整流器電流超過預設值,這顯示輸入線電
+流過高或有 IGBT短路
+可能的原因及解決方法:
+-- 硬件損壞,更換驅動器 (如果故障長期存在 )"
+207,CnvGndFlt,S,"當DriveType是60A則不適用,整流器檢測到接地故障
+可能的原因及解決方法:
+-- 接地故障,切斷電源檢查有否任何一相電線接地"
+208,BusCapFail,S,"驅動器的功率損耗超出限值,可能是直流母線內
+的電容損壞;故障最低限值可通過維修工具修改
+參數PlossThrpre%、PlossThridle%及Ploss
+Thrrun%的值,應同時參閱AROVbusfilms"
+209,DCLinkOCT,S,"只適用於DriveType是 40A,直流母線電流過高
+可能的原因及解決方法:
+-- 電動機相電線短路,檢查電動機接線
+-- 接地故障,切斷電源檢查有否任何一相電線接地"
+210,CnvIPMFlt,E4,"只適用於DriveType是 25A或LCRD,檢測到 IPM故障
+可能的原因和解決方法:
+--IGBT閘極供電器損壞或短路,更換驅動器 (如果故障長期存在)
+--IPM硬體損壞,更換驅動器 (如果故障長期存在)
+-- 接地故障,切斷電源檢查有否任何一相電線接地"
+211,BattryChrgd,,"只適用於正處於ARO(EN)模式
+在 ARO模式時驅動器檢測到電池有充電電流,這
+是不容許的,充電電流限額由參數MaxBatChrgIA控制"
+212,CnvVmagFlt,E4,"這故障會在當驅動器在發電運行狀態下出現,設計自的是當驅動器在發電運行狀態下AC線失去時,避免其他控制元件受到傷害
+-- 這故障管理只會在驅動器在發電運行狀態下,同時正常 AC線電壓參數 ACMainVrms的設定≦400才會啟動,假如LowVoltOp0/1參數設定為1,這故障管理是不會啟動的"
+voltage_faults
+300,DCBusOver,E3,"直流母線電壓高於正常值( 750V)的 108%
+可能的原因及解決方法:
+-- 檢查參數DBRMode設定是否正確(0-3)
+-- 檢查參數 Inertia(Kg-m2)的設定是否過高"
+301,DCBusUnder,E6,"直流母線電壓低於限定值
+-- 如電壓415<Vac≦480,限值=正常電壓的 70%(750V)
+-- 如電壓 380≦Vac≦415,限值=309Vdc
+-- 如電壓Vac<380,限值=正常電壓的 70%(750V)
+正常AC電壓應根據EEPROM參數ACMainVrms"
+302,VACOver,C,"交流電源電壓超出限定值:
+-- 如電壓 415<Vac≦480,限值=正常電壓 112%
+-- 如電壓 380≦Vac≦415,限值=477Vrms
+-- 如電壓Vac<380,限值=正常電壓的 115%
+正常AC電壓應根據EEPROM參數ACMainVrms"
+303,VACUnder,C,"交流線電壓低於限值,限值取決於驅動器的
+brown-out功能是否生效:
+對於CAN介面 (Interfacetype1)但不是 JIS也不是
+HSOVF,速度曲線產生器是內置在驅動器時,
+brown-out功能需要有效
+-- 如交流線電壓低於正常 15%, brown-out功能啟
+動,速度會減低,記錄 310 ACbrown-out警告
+-- 如交流線電壓低於正常 30%, brown-out功能啟
+動,速度會進一步減低,記錄 303VACUnder故障
+對於其他介面,速度曲線產生器是外置於驅動器時, brown-out功能需要禁止
+-- 如交流線電壓低於正常 15%, 記錄 303VACUnder故障在兩種下,對303VACUnder故障的反應是:
+-- 完成當前的運行
+-- 然後進入驅動器關閉狀態
+-- 故障清除後,立即退出驅動器關閉狀態,故障可自動清除
+正常電壓的定義是:
+--380 Vrms: 380<=Vac<=415
+-- 否則是Vac
+--Vac=EEPROM ACMainVrms參數設定"
+304,VACImbal,C,交流輸入電源線電壓差值超過 10%
+305,PLL Unlock,E,"交流輸入電壓的相位鎖環已打開,成因可能是嘗試運行時 IGBT已損壞,這故障會啟動 SAS"
+306,SinglePhase,S,"當驅動器設定為單相模式,而 T 相接到帶電輸入,這故障便出現;在單相模式時,只需要 R 和 S 相, T 相需要懸空;參閱 E2PROM 參數 SinglePhase0-2"
+307,PLL FreqRng,E,"當沒有 305故障,這故障是由於驅動器交流電源頻率超出 PLLfreqbandHz 參數所設定的頻帶寬超過 PLLfreqtimems參數設定的時間引起,如果這故障頻繁發生,應該是交流電源的問題"
+308,WeldedMx/Px,S,"當驅動器進入電源關閉狀態時,假如直流母線的電壓在指定的時間內沒有低於最低限值,系統會認為MX和/或PX接點可能粘著
+警告:切勿重新接通驅動器的電源除非已確認和清除故障,檢查 Inp:VrmsVdc參數以確認 Vdc是以停留在 Vrms1.4倍的高水平而 MX和 PX的實際狀態是0"
+309,Vsacalesoff,W,"當檢測到交流線電壓與直流母線電壓不一致時,
+這故障便被記錄,檢測會在直流母線足夠時間充
+電至靜上值, M1吸合後才進行,這故障意味著
+DCBusfscaleV及ACLinefscaleV這兩個參數設定不正確"
+310,ACBrown-out,W,"只適用於 InterfaceType=1
+這警告會在交流線電壓下降至低於正常的 15%時
+出現,當電壓低於正常的 30%, 303VACUnder
+故障會被記錄,驅動器會在有 BrownOut事故下
+仍可以用較低的速度曲線運行,但假如出現 303
+VACUnder,驅動器完成該次運行後便會拒絕其他運行指令"
+311,ACAllErr,E,"以下其中一種情況都會引致這故障出現:
+1) 交流電源電壓比 302VACOver參數所設定的最
+低限值高出某限值,這些限值是:
+-- 如電壓 415<Vac≦480,限值=正常電壓 125%
+-- 如電壓 380≦Vac≦415,限值=519Vrms
+-- 如電壓Vac<380,限值=正常電壓的 125%
+正常AC電壓應根據EEPROM參數ACMainVrms
+2) 當PTR運作時同時出現以下三種故障:
+--302VACOver和
+--304VACImbal和
+--307PLLFreqRng"
+312,DBTRShrtErr,C,"只適用於 AROType=NIARO(JIS)和 DBRENE=1 DIS=0
+這故障是用作檢測 DBTR的短接,如有發電機,
+設定 DBRENE=1 DIS=0為 1, 如 用 於 NIARO模
+式,設定AROType為 3,檢查DBTR有否損壞"
+313,AC/DCCalib,I,"只適用於LowVoltOp0/1=1
+這故障只會在低壓運行模式下生效,校對交流和
+直流電壓感應器所得出的交叉校對指數值不是大
+於 1.5便是少於 0.5"
+314,CnvResFltV,E,"這故障管理只會在 304VACImbal事件啟動後才
+會生效,當有轉換器的瞬間電壓最低限值超過AC
+MainVrms”參數設定值的 25%便會出現這故障,
+請檢查三相交流電源輸入是否合理平衡"
+315,CnvResFltF,E,"由於驅動器的交流輸入發生間歇性缺相而導致電
+壓共鳴便會出現這故障,請檢查三相交電源是否
+缺相、接觸良好及合理平衡"
+316,BatOverVolt1,-,保留給低電壓驅動器使用
+317,BatUnderVolt,-,保留給低電壓驅動器使用
+318,OCBT Under,-,保留給低電壓驅動器使用
+319,Cnv I imbal,E,"只適用於Drivetype是 160A-CR
+此故障是檢測逆變器電流不平衡,如檢測到不平
+衡便會關閉驅動器避免硬件受到破壞,當出現缺
+相電流便會不平衡"
+brake_faults
+400,Brake S1 SAS,C4,"制動器開關狀態反饋錯誤,檢測當驅動器在候命狀態和運行期間都會進行,這事件亦適用於 Brk"
+401,Brake S2 SAS,,"SwType0-4的設定值是 0或 4
+可能的原因及解決方法:
+-- 制動器開關類型設定錯誤,檢查參數 BrkSw
+Type0-4
+-- 制動器開關接線錯誤,檢查制動器接線及電源
+-- 制動器沒有打開,檢查接線和制動器電源
+-- 制動器延時不足,檢查參數BrkPickTimems
+及BrkSetlTimems"
+402,BrakeStatus,E4,"只適用於 IntBrkType0-2的設定是 0,制動器開
+關狀態反饋錯誤"
+403,BrakeBY,E4,"只適用於 IntBrkType0-2的設定是 0,制動器繼
+電器 BY的一對或兩對常閉接點狀態不正確,當
+PTR啟動,打開制動器指令發出前,BY繼電器應啟動
+可能的原因及解決方法:
+-- 制動器接線錯誤,檢查制動器接線
+-- 制動器電源錯誤,檢查制動器電源及接線
+-- 調整參數: SXPickTimems"
+404,BrakeIOff,E4,"只適用於 IntBrkType0-2的設定是 1
+如使用內置制動器控制,當制動器反饋電流超過
+BrkIOffsetA的設定值時,這個故障便被記錄"
+405,BrakeIDrop,E4,"只適用於 IntBrkType0-2的設定是 1
+當內置控制令制動器跌出,如制動器的反饋電流
+超過BrkIHoldA參數設定值的最低限值,這個
+故障便被記錄"
+406,BrakeIHold,E4,"只適用於 IntBrkType0-2的設定是 1
+當內置控制打開制動器,如制動器的反饋電流低
+於BrkIHoldA參數設定值的最低限值,這個故
+障便被記錄"
+407,BrakeIMax,E4,"只適用於 IntBrkType0-2的設定是 1
+當內置制動器控制的反饋電流超過BrkIMaxA參
+數設定值的最低限值,這個故障便被記錄"
+408,BrkS1ESTOP,E4,"只適用於DriveType=428或 460或,制動器開關狀
+態反饋錯誤,檢測當驅動器在候命狀態和運行期
+間都會進行,這事件亦適用於BrkSwType0-4的
+設定值是 0或 4
+可能的原因及解決方法:
+-- 參數設定錯誤,檢查BrkSwType0-4”設定
+-- 制動器開關接線錯誤,檢查制動器開關接線
+-- 制動器沒打開,檢查制動器接線及電源
+-- 制動器延時不足,查看BrkPickTimems及Brk
+SetlTimems參數的設定"
+409,BrkS2ESTOP,E4,"只適用於DriveType=428或 460或,制動器開關狀
+態反饋錯誤,檢測當驅動器在候命狀態和運行期
+間都會進行,這事件亦適用於BrkSwType0-4的
+設定值是 0或 4
+可能的原因及解決方法:
+-- 參數設定錯誤,檢查BrkSwType0-4”設定
+-- 制動器開關接線錯誤,檢查制動器開關接線
+-- 制動器沒打開,檢查制動器接線及電源
+-- 制動器延時不足,查看BrkPickTimems及Brk
+SetlTimems參數的設定"
+410,LowSpeed,W,"只有當TwoStepSpeed0/1=1時才能查看到
+此故障顯示兩級速度曲線操作的位置傳感器設定
+錯誤,兩級速度已無法操作,只能以低速運作
+注意:有兩級速度曲線操作的電梯起初是需要由
+最底層運行到最高層進行井道位置學習運行,在
+這學習運行完成之前, 410LowSpeed是不能清除
+的,同時只可以低速運作"
+411,BrkS1DECEL,D4,"只適用於 JISFunction0/1=1
+可參閱 400BrakeS1SAS, 401BrakeS2SAS,
+408BrkS1ESTOP及 409BrkS2ESTOP"
+412,BrkS2DECEL,D4,"只適用於 JISFunction0/1=1
+可參閱 400BrakeS1SAS, 401BrakeS2SAS,
+408BrkS1ESTOP及 409BrkS2ESTOP"
+413,BrkDesatErr,E4,"只適用於DriveType=428或 460
+制動器電流超過由硬件檢測的預設水平"
+414,BkBusOver,I,"只適用於DriveType=428或 460
+制動器母線超過預設限值"
+415,BkBusUnder,I,"只適用於DriveType=428或 460
+制動器母線低於預設限值"
+416,Bkfbktmouy,E4,"只適用於DriveType=428或 460
+制動器打開時電流沒有超出預設限值"
+417,BkSWOct,E4,"只適用於DriveType=428或 460
+制動器電流超過預設限值"
+418,Bklfttmout,-,只適用於UltraDrive
+419,Bkdrptmout,-,只適用於UltraDrive
+420,BkDlyDetW,W,"只適用於 JISFunction0/1=1
+用於制動器延遲檢測,當 LB繼電器吸合到 Brake
+picked逾時,或在行機時 BS繼電器跌出,這個故
+障便被記錄"
+421,BkDlyDecE,S,"只適用於 JISFunction0/1=1
+用於制動器延遲檢測,當 LB繼電器吸合到 Brake
+picked逾時,或在行機時 BS繼電器跌出,這個故
+障便被記錄;即使能完成該次運行,但是不會再
+運行除非進行POR或清除這故障記錄"
+422,BrkShrtCrkt,-,保留給低電壓驅動器使用
+423,BrkIState,E4,"只適用於 IntBrkType0-2的設定是 1或 2
+在發出打開制動器之前已檢測到制動器電流,重
+新檢查制動器接線,以確保制動器在電梯準備運
+行狀態下及在打開制動器指令發出之前,制動器
+不會啟動"
+424,BrakeINeg,E4,"只適用於 IntBrkType0-2的設定是 2
+檢測到制動電器負電流,重新檢查所有制動接線
+硬件和制動器電源連接是否正確,假如所有接線
+都正確,有可能是制動器電流檢測感應硬件損壞"
+motion_faults
+500,Overspeed,E4,"電動機超速,有關速度限值如下:
+--MCSS模式:Duty Speed mm/s參數可調百份比
+--Manual模式:Man Speed mm/s參數可調百份比
+--CANNormal:Duty Speed mm/s的 110%
+--CAN Relevel:max Level的固定百分比=20mm/s
+--CANLearn:max Learn的固定百分比=500mm/s
+--CANERO/TCI: Insp Speed mm/s的固定百分比
+--CAN Rescue:max recuse的固定百分比=300mm/s
+MCSS及Manual模式,百份比可用維修工具分別
+調整 MCSSOverspeed%及 MANOverspeed%
+參數"
+501,PosTracking,E4,"位置跟踪誤差超出限值,這表示位置反饋並非
+根據速度曲線產生器的位置參考進行跟踪;相
+關參數:PosErrLimmm"
+502,VelTracking,E4,"速度跟踪誤差超出限值,速度反饋並非根據速
+度參考進行跟踪:
+可能的原因及解決方法:
+-- 電動機相序錯誤,修改參數MotorPhase0/1
+-- 編碼器反饋錯誤,檢查編碼器接線和安裝
+-- 參數設定值錯誤,檢查 InertiaKg-m2設定值
+-- 起動加速率過高 /預轉力矩不正確,檢查秤重
+裝置,如無秤重裝置,增大 StartGainOtPU
+參數的設定值
+-- 制動器沒有打開,檢查制動器接線和電源
+-- 井道障礙,檢查井道有否障礙物
+-- 故障限值可通過調整TrackErrormm/s參數"
+503, LRTMotion, E4, "當進行電動機鎖軸定位測試時檢測到有移動,
+如採用永磁電動機,接通主電源後首次運行之
+前都會進行電動機鎖軸定位測試,以確認磁鐵
+的位置,故障限值是根據 LRTmoterreDeg參
+數,假如出現故障,可能制動器調整不正確"
+504,EncPosErr,W,"磁極位置錯誤,這故障是防止電動機無法產生
+力矩,故障原因可能是編碼器與電動機之間出
+現機械滑移或者是進行電動機鎖軸定位測試時
+磁極位置計算錯誤
+-- 檢查編碼器安裝是否牢固可靠,編碼器電纜
+接線插頭是否有鬆動"
+505,SPARE,D,不使用
+506,StoppingErr,W,"由於每次停車時未能滿足停車條件而出現逾
+時,參考參數PosStopTolmm及VelStopmm/s"
+507,Posat1LS,NC,"只適用於 InterfaceType=1
+不期然的 1LS位置, 1LS訊號在期望的範圍外出
+現,或 1LS的狀態與井道位置並不相符"
+508,Posat2LS,NC,"只適用於 InterfaceType=1
+不期然的 2LS位置, 2LS訊號在期望的範圍外出
+現,或 2LS的狀態與井道位置並不相符"
+509,Floorat1LS,NC,"只適用於 InterfaceType=1
+不期然的 1LS樓層, 1LS訊號在期望的樓層外出現"
+510,Floorat2LS,NC,"只適用於 InterfaceType=1
+不期然的 2LS樓層, 2LS訊號在期望的樓層外出現"
+511,1LS&2LS!,NC,"只適用於 InterfaceType=1
+1LS和 2LS訊號同時出現"
+512,MissingVane,NC3,"只適用於 InterfaceType=1
+期望的井道感應板訊號沒出現,只會在離開感
+應 板 或 期 望 的 感 應 板 過 渡 沒 出 現 時 記 錄 此 故
+障,檢修和校正運行時是不會進行這檢測的"
+513,NoPRSTrans,NC3,"只適用於 InterfaceType=1
+期望的感應板過渡沒出現,只會在進入感應板
+或期望的感應板過渡沒出現時記錄這故障,檢
+修和校正運行時是不會進行這檢測的"
+514,Enc < > Vane,NC3,"只適用於 InterfaceType=1
+出現不期望的感應板過渡,可能的原因及解決
+方法:
+--CarDir0/1參數設定錯誤
+--VaneSensor Type參數設定錯誤
+-- 位置參考PRS訊號接線錯誤
+-- 位置參考PRS出現錯誤過渡
+-- 編碼器沒有牢固地連接到電動機轉子
+-- 自從上次進行井道位置學習運行後井道磁極移位
+-- 鋼帶或鋼絲繩在繩輪繩槽打滑嚴重
+-- 鋼帶或鋼絲繩拉伸嚴重"
+515,NTSDfailed,W,"只適用於 InterfaceType=1
+-- 在正常運行時,正常減速曲線不能及時減速
+令電梯停在超出目標樓面,定時減速分兩個
+階段,包括爬行區域
+-- 這故障只會在終端層才會被觸發,觸發情況
+是正常超出樓面的速度曲線和線性減速速度
+相比超出 110%"
+516, Corrfailed,D,"只適用於 InterfaceType=1
+校正運行未能停在目標樓面;在校正運行時轎
+廂停在限位開關或感應板以外或停在終端層以
+外其他樓層,停車後這故障便會被記錄"
+517,DDPError,,"只適用於 InterfaceType=1
+延遲驅動器保護故障 (DDP),電梯超出感應板後
+的某時間指定值, ERO和機頂檢修運行時是不
+會進行這檢測的,故障只能通過驅動器 POR或
+軟件清除,時間指定值故障限值是根據DDPsec
+參數"
+518, BeltCmpErr,,"只適用於 InterfaceType=1
+在進行井道位置學習運行時檢測到鋼帶及隨行
+電纜修正係數的不平衡幅度非常大,特別是偏
+移指數超過額定力矩的 25%,修正係數可以用維
+修工具查看BeltCmp
+:SlpmA/m
+及
+BeltCmp:OffsetA"
+519,RlvPermitErr",,"只適用於InterfaceType=1 和Load Weigh Type=1
+當轎廂超載時,控制器給出寬容讓電梯再平層,這個矛盾環情況可持續>200ms"
+520,RllbckStart,W,"只適用於 InterfaceType=1
+電梯啟動時倒溜超過 5mm"
+521,RllbckStop,W,"只適用於 InterfaceType=1
+停車時倒溜或超過樓面超過 5mm"
+522,ManualRescue,D,"只適用於 InterfaceType=1
+SPBC匯報轎廂曾進行手動救援運行, (驅動器斷
+電,但 SPBC打開制動器 ),存儲在驅動器的位置
+不被確認,在下次運行前會進行鎖軸測試"
+523,MovedatPOF,W,"只適用於 InterfaceType=1
+接通電源時, SPBC或 GECB和驅動器之間的位
+置數據有矛盾, SPBC或 GECB的位置由驅動器
+揣測"
+524,NoEncSignl,E,"只 適 用 於EncoderType0/1 的 設 定 是0
+(incrementaldouble-ended)
+檢測不到編碼器通道的 A輸入,可能編碼器線未
+接,編碼器電源故障,或編碼器故障"
+525,NoRlvSpdChk,D,"再平層速度過高, (≧0.285m/s)"
+526,NoRlvTooMny,D,"連續嘗試了 20次再平層運行仍未能開始正常運行"
+527,NoRlvLostDZ,D,"DZ訊號丟失或檢測到UIS/DIS訊號與 mm-位置不脗合"
+528,profileErr,W,"所選擇的速度曲線和系統環境不兼容
+A)LS1或 LS2的距離太短 (在井道位置學習運行
+時測出 ),驅動器無法在這範圍內停車,可能
+速度過高或減速距離設定太短,亦有可能是
+實際 LS距離短,可通過 M-1-7將量度所得的
+距離和最少要求作比較
+B)
+參數NomSpeed的設定過高,例如用
+TCBC, NomSpeed>1.8m/s,這設定會導致
+校正運行無法到達目標感應板,這情況同時
+視符參數VaneSensorType的設定"
+529,Noendfdbk,E4,"編碼器未安裝或編碼器訊號未被檢測到,當電
+動機的轉速超過由參數NoEncVThrsPU所定明
+的某一限值而編碼器反饙速度低於 1mm/s,這
+故障便被觸發; 檢查編碼器和電動機軸的連
+接,同時檢查電動機參數是否正確"
+530,Noenctmout,E4,"當變頻器開始發出速度曲線指令後,在參數
+Noencflttsec設置的時間內檢測到電機速
+度小於 1mm/s,該故障被觸發,可能的原因及解決方法:
+-- 檢查編碼器接線和安裝
+-- 啟動預轉矩不正確,檢查秤重裝置,如無秤
+重裝置,請增大參數設置StartGainOtPU
+-- 制動器沒有打開,檢查接線和制動器電源
+-- 井道障礙阻塞
+-- 故障保護限值可通過調整參數Noencflttsec"
+531,PRSSigs1LS,NC,"只適用於 InterfaceType=1
+不期望的 1LS過渡訊號在靠近已學習的LS區域出
+現,只適用於已有有效層高表及限位開關訊號"
+532,PRSSigs2LS,NC,"只適用於 InterfaceType=1
+不期望的 2LS過渡訊號在靠近已學習的LS區域出
+現,只適用於已有有效層高表及限位開關訊號"
+533,AROOverspd,E,"只適用於 InterfaceType=2或 3和AROType=2
+當電動機轉速超過AROOverspeed%參數 (ARO
+Speedmm/s的某百分比 )所設定的限值,便會記
+錄 這 故 障 , 當 AROSpeed%=0 時 , 這 故 障 無
+效,當這故障出現,驅動器會立即終止運行"
+534,ABL Abort:LW,ER,"只適用於 InterfaceType=1
+收到提早打開制動器指令,但由於沒有有效的
+重量數據而指令被忽視"
+535,TimeoutPTR,ERS,"只適用於 InterfaceType=1
+在PrepareToRun狀態下 (提早打開制動器 ),驅
+動器超過 60秒仍沒收到這指令"
+536,TimeoutLB,ERS,"只適用於 InterfaceType=1
+在 LiftBrake狀態下 (提早打開制動器 ),驅動器
+超過 16秒仍沒收到這指令"
+537,NoEndRunCmd,ERS,"只適用於 InterfaceType=1
+在STOPPED 子 狀 態 下 等 待DriveCommand
+EndRun,驅動器超過 3秒仍沒收到這指令"
+538,Abort:EndRun,ER,"只適用於 InterfaceType=1
+OPB指令 (DriveCommandEndRun)以正常減速
+運行曲線終止運行"
+539,LvTransUnclr,NC3,"只適用於 InterfaceType=1
+用單感應器的PRS系統中檢測到不明確的過渡訊
+號,可能是感應板的其中一端,可能原因是,
+不明確的 mm-位置 (ESTOP滑行、在 LS範圍內的
+復位運行 )及首 5mm的過渡運行"
+540,ShockDetect,W,"RE/REM/EAR檢測到震動情況,以下參數是用
+作定義檢測故障的限值: StartShockLVL%及
+StopShockLVL%"
+541,SinCosWarng,W,"以下任何一種情況都記錄這故障:
+-- 採用CEIB板和 sin/cos編碼器
+a. 當採用 CEIB板,如任何模擬編碼器訊號出
+錯,這故障都會被記錄,檢查 CEIB的 P2到
+GDCB的P10插座的連接
+b. 假 如 參 數 EncoderType0/1錯 誤 地 設 定 為
+0,這故障也會被記錄
+-- 採 用 沒 有 CEIB 板 的 增 量 編 碼 器 , 假 如 參 數
+EncoderType0/1錯誤地設定為 1,這故障也
+會被記錄"
+542,DecelReqFl,D,"只適用於 InterfaceType=3
+有故障出現需要計時減速,因此故障訊息會送
+到控制櫃要求計時減速"
+temperature_faults
+600,InvTmpWarn,W,逆變器沉熱器的溫度超過 80°C
+601,InvTmpOver,C,"逆變器沉熱器的溫度超過 85°C,故障檢測包括推斷,故障不能清除,除非沉熱器的溫度降低於故障值以下 5°C"
+602,InvTmpFail,C,"逆變器沉熱器的模擬溫度感應器沒接線或損壞,風扇會啟動並在有這故障存在一直保持轉動"
+603,InvTmpwarn,W,整流器沉熱器的溫度超過 80°C
+604,CnvTmpOver,C,"整流器沉熱器的溫度超過 85°C,故障檢測包括推斷,故障不能清除,除非沉熱器的溫度降低於故障值以下 5°C"
+605,CnvTmpFail,C,"整流器沉熱器的模擬溫度感應器沒接線或損壞,
+風扇會啟動並在有這故障存在一直保持轉動"
+606,Mtr TmpOver,C,"電動機的溫度接點曾經改變狀態,不是溫度過高
+便是接點線路有問題,檢查電動機內的溫度接
+點,溫度接點應該是常閉,假如是常開應改為常
+閉"
+607,Reactor Tmp,C,"來電電抗器內的溫度開闢開路,這表示電抗器的
+溫度過高"
+608,DBRTmpOver,C,"只適用於 InterfaceType=1及DBRMode0-3>0
+外置智慧型DBR內的熱敏開關斷開"
+609,AC/DCCalibr,C,"只適用於LowVoltOp0/1是設定為 1
+檢校曾進行以確保交流電壓感應及直流電壓感應
+一致"
+610,BattOvr Tmp,I,"電池充電裝置的熱感應器正讀得高溫或感應器斷
+開,這是由於:
+-- 安裝期間出錯,沒有連接感應器
+-- 充電器的待充電期過長
+-- 電池發熱
+電池應該安裝正確,這故障顯示不是因環境過熱
+而令電池 /充電器發熱,便是過量充電,如持續長
+時間,必須認真檢"
+611,MTC/RTCFlt,-,保留給UltraDrive使用
+state_faults
+700,SafteyChain,E/W,"安全迴路被斷開,安全迴路斷開會令 SX繼電器跌出,導致驅動器把電動機及制動器關閉,電梯急停
+-- 在 422系統,反應是 ESTOP
+-- 在CAN系統,反應是記錄事件"
+701,NoManInput,E,"假如驅動器是處於手動模式而手動模式接線被拆除,這故障便會被記錄"
+702,PrechrgTime,W3,"直流母線未能在指定時限內充電到最低限值,指定時限如下:
+--60A V.2驅動器為 2.2秒
+--120A V.2驅動器為 4.4秒
+--160A V.2驅動器為 6.6秒
+--20A/30A/40A V.2.1,30A/40A V2.2驅動器為1.2秒
+-- 其他能源再生Regen驅動器為 10秒
+驅動器進入準充電狀態後開始計時,時間屆滿後
+MCSS系統中的驅動器進入電源關閉狀態,等待 2
+分鐘後再嘗試,而能源再生 Regen驅動器的嘗試
+取決於交流線電壓的規格,準充電嘗試次數沒有限制
+CAN系統中的驅動器進入電源關閉狀態,等待 30
+秒後再嘗試,而能源再生 Regen驅動器的嘗試取
+決於交流線電壓的規格,假如連續 3次嘗試都逾
+時,驅動器便會關閉"
+703,SRlyFault,E4,"S1繼電器的常開接點狀態錯誤,參閱參數 SXPick
+Timems"
+704,DBDFault,E4,"超過一對 S1、 BY1或 BY2繼電器的常閉接點狀態
+錯誤,驅動器在關閉前有 3次嘗試運行機會,參
+閱參數 SXPickTimems"
+705,E2Invalid,E,"EEPROM內有參數的設定值與現在的 SCN 不 兼
+容,或新的 EEPROM有參數未設定,不成立的或
+空白的參數必須糾正,按 SHIFT+ENTER可檢測
+有那些未設定的參數及位置"
+706,E2WriteLim,W,"EEPROM的寫入次數超過容許次數
+Metricwrites:最多 100,000次
+Eventwrites:最多 1,000,000次"
+707,ADCOffset,C,"ADC偏移差別超過ADC滿額的 2.9%,或ADC增益
+差別大於 6.5%,可能是由於模擬電路有問題"
+708,CmdtoAbort,D,"只適用於 InterfaceType=1
+運行被 OPB指令 (DriveCommanddir=none)以計
+時減速終止,這故障不會引致驅動器關閉"
+709,PRSSigNoise,D,"只適用於 InterfaceType=1
+在某一段固定時間內出現太多位置參考 PRS訊號
+轉變"
+710,UIBDIBErr,E,"只適用於 InterfaceType=1
+UIB/DIB輸入與TCBC類控制器發出運行指令不一致"
+711,DBDShutdown,S,"曾 嘗 試 3 次 改 正 繼 電 器 的 錯 誤 狀 態 , 超 過 一 對
+S1、 BY1或 BY2繼電器接點狀態錯誤,驅動器被
+禁止再運行"
+712,PostTrqTime,W,"電流在指定時間內沒有降低至零,這故障便會被
+記錄"
+713,Blockbyxxx,S,"由於檢測到某個數目的關鍵故障 (清單中的 S類故
+障 )或一些已存在,而運行次數限制的事件已滿
+額,驅動器被禁止再運行,需按指定步驟才能解
+除禁止"
+714,B_MODEErr,W,"只適用於InterfaceType=2
+或3
+及ARO
+Type=3(NIARO)
+從驅動器收到 201CnvldError/202Cnviq
+Error/208BusCapFail/305PLLUnlock或檢測
+到直流母線電壓低於 650V,之後最少 200ms內沒
+有檢測到B_MODE"
+715,AROBatPower,D,"只適用於 CAN佈局,在 MRO/ARO運行時電池的
+電流過大,例如 48V的電流>15A超過 800ms"
+716,IllegalCmd,W,"只 適 用 於InterfaceType=1 的 GECB 系 統 同 時
+CarControllerICD≦10
+接收到一個並非期望而當時的狀態是無法執行的
+指令"
+717,TriacStuck,E,"只適用於 InterfaceType=1
+當兩隻Triac均被禁止而安全迴路接通,這故障便
+會被記錄,在ARO運行時不會進行這項檢測"
+718,PRSConfig,C,"只適用於 InterfaceType=1
+位置參考PRS的設置不正確,原因是:
+-- 感應器的 offsetmm超出 VaneLengthmm的設
+定範圍
+-- 沒有安裝DZ,LV1config0/1/2=0及LV2config
+0/1/2=0
+-- 兩支感應器的距離<5mm或感應器的次序錯誤,正確次序是UIS>LV1>LV2>DIS"
+719,OAROConfig,I,"AR繼電器上的AR1/AR2接點粘著,如檢測到這情
+況,最佳ARO功能會被禁止,但正常運行則允許,控制器會分析這故障碼並會通過REM要求服務"
+720,WeldedBLV,I,"BLV繼電器的接點粘著,驅動器允許 ARO及正常
+運行,但在 ARO運行後不能完全關閉電源,假如
+停電持續,這會使電池急速放電令電池壽命縮短
+及ARO不能運行,控制器會通過REM要求服務"
+721,PwmExistFlt,-,保留給UltraDrive使用
+722,E2ReadCkSm,-,保留給UltraDrive使用
+723,UCMinRun,C,"只適用於 InterfaceType=1同時UCM-ENon/off=1
+轎廂在開門情況下離開開門區,這故障出現後會
+禁止行機,直至找出UCM故障原因後才能由合資格人員取消故障,這故障只能以 ERO運行或用維修工具而不能用POR取消"
+724,UCMinSlide,C,"只適用於 InterfaceType=1同時UCM-ENon/off=1
+電梯在 DZ內因 ESTOP急停後再在打開門情況下
+滑移離開開門區,這故障出現後會禁止行機,直
+至找出UCM故障原因後才能由合資格人員取消故
+障,這故障只能以 ERO運行或用維修工具而不能
+用POR取消"
+725,UCMBrkBlock,C,"只適用於 InterfaceType=1同時UCM-ENon/off=1
+UCM-EN制動器監察檢測到故障,這故障正減弱
+制動器制停轎廂的能力,這故障出現後會禁止行
+機,直至找出制動器故障原因後才能由合資格人
+員取消故障,這故障只能以 ERO運行或用維修工
+具而不能用POR取消"
+726,TmoutSfcMsg,D,"只適用於 InterfaceType=1同時UCM-ENon/off=1
+GECB與 SafetyChainSignals通訊逾時 (用於 UCM-
+EN),任何運行都不允許,除非通訊重新建立"
+727,TostpSfcMsg,D,"只適用於 InterfaceType=1同時UCM-ENon/off=1
+由於 726事件導致電梯要以計時減速終止運行而
+引致逾時,此情況的發生是當 726TmoutSfcMsg
+出現同時UCM監察正在生效"
+728,SlackRope,S,"只 適 用 於LoadWeighType=2 同 時Interface
+Type=1
+有部份曳引鋼絲繩有問題或脫離曳引輪,驅動器
+會通過夾持式秤重裝置檢測每一條鋼絲繩的負載
+數據,假如和正常比較負載數據很低,這事件便
+會被記錄;電梯不會正常運行並需要檢查,即使
+鬆繩的問題已解決,電梯也只容許檢修運行;這
+功能由參數NumLwSensorData啟動"
+729,SysTripOCBT,-,保留給低電壓驅動器使用
+730,S2RlyFault,-,保留給低電壓驅動器使用
+750,ARUFailure,I,"ARO操作失敗;假如驅動器提出 OARO,但控制
+器在指定時間還沒反應,驅動器會終止嘗試
+OARO並釋放 BLV繼電器,驅動器會嘗試 3次,假
+如 3次都失敗,驅動器會記錄這事件,並在回復
+正常供電後將記錄傳送到控制器作為警報;檢查
+電池,確保電池沒損壞及接線良好"
+751,DischrgBatt,I,"當進入 ARO模式,驅動器檢測到電池處於放電狀
+態 , 並 發 現 電 壓 低 於 45V(ARUR1) 或 90V(ARU
+R2),驅動器不會執行ARO,電池可能需要更換"
+752, BatChrgFlt,I,"ARU電池在預獲取充電資格階段被發現電池充電
+板故障,每次上電 GDCB都會通過電池充電板監
+察充電狀態訊號的工作週期,假如訊號消失
+(ARU1和 ARU2)或這訊號的工作週期是 50%1%
+超過 2分鐘 (只限 ARU2), GECB記錄這事件並送
+到控制器作為警報;請檢查電池充電板的接線,
+電池充電板可能需要更換"
+760,MissingBatt,I,保留給OARO使用
+761,BattTmpFlt,I,"假如電池溫度感應器被拆除或檢測到過高 (或過
+低 )超過 5分鐘,這故障便會被記錄,請檢查電池
+溫度感應器"
+762,BattFlt,I,"電池充電器的離散訊號BAT-FAULT生效,只會在
+正常操作時才會檢查位元,在 OARO時則不會,
+這故障表示沒有電池或電壓過高或充電故障"
+763,Welded ARx,I,"AR繼電器的AR1/AR2接點出現粘著,當這故障出
+現,最佳的ARO功能會禁止,但正常運行則容許"
+764,ARO AlarmCR,I,"這事件記錄會傳送到REM中央用作清除在ARU操
+作時所產生的警報"
+765,LVDPrechrg,-,保留給低電壓驅動器使用
+task_overrun_faults
+800,1msTask,S,1ms工作超負荷 (合約工程 )
+801,10msTask,S,10ms工作超負荷 (合約工程 )
+802,40msTask,S,40ms工作超負荷 (合約工程 )
+803,CnvTask,S,整流器工作超負荷 (合約工程 )
+804,InvTask,S,逆變器工作超負荷 (合約工程 )
+805,200msTask,S,200ms工作超負荷 (合約工程 )
+communication_faults
+900,MCSSTimeout,E,"只適用於 InterfaceType=0或 4
+MCSS沒收到真確的通訊超過 80ms"
+901,SVCToolErr,W,檢測到接到連接阜的維修工具有通訊故障
+902,CANErr,W,"只適用於 InterfaceType=1
+檢測到CAN通訊錯誤"
+903,E2CommWrite,W,把數據存儲到EEPROM時出現錯誤
+904,LWSSTimeout,W,"只 適 用 於InterfaceType=1 同 時LoadWeigh
+Type=1或 2,變頻器在指定時間內未收到秤重訊
+息,當收到真確的秤重訊息後故障記錄便會被清
+除"
+905,LWSSBadVal,W,"只適用於 InterfaceType=1同時LoadWeighType
+=1或 2,驅動器收到的秤重訊息中有錯誤訊息
+--Loadweigh=1:驅動器從 LWB2收到以百份比
+計算的滿額值
+--Loadweigh=2:驅動器從夾持式秤重裝置收到
+以Kg量度的滿額值"
+906,NoLSMsg,NC,"只適用於 InterfaceType=1
+驅動器沒收到DriveHoistwaySignal訊息超過 3秒"
+907,PrimaryCRC,W,"驅動器應用系統完成了初級上載器的 CRC,但與
+轉換裝置的運算所得值不脗合"
+908,DriveCRC,S,"驅動器應用系統完成了驅動器軟件的 CRC,但與
+轉換裝置的運算所得值不脗合"
+909,CANBusoff,W,"只適用於 InterfaceType=1或 4
+由於 CAN母線持續出現通訊故障或有 CAN電源故
+障,驅動器的CAN控制器把自身關閉"
+910,CANOPB_Init,W,"只適用於 InterfaceType=1
+CAN通訊軟件初始化失敗"
+911,CANTxQFull,W,"只適用於 InterfaceType=1或 4
+CAN連接阜的傳送隊伍超載,有訊息已丟失"
+912,NoFloorInfo,W,"只適用於 InterfaceType=1
+不論是 SPBC或 GECB都沒有按驅動器的要求把真
+確的位置資料傳送到驅動器,超過以下時間仍未
+收到回應便介定為超時:
+--SPBC: 200ms
+--GECB:起動訊息發出後 200ms"
+913,MCSSWarning,W,"只適用於 InterfaceType=0
+檢測到MCSS 通訊故障 , 包括Checksum 、
+Framing、Parity或不成立的形式"
+914,PowerE2Err,S,"只適用於有 el2CEEPROM存儲空間的驅動器
+由於電源部份板上的 EEPROM因差劣或不明確的
+驅動編碼數據令電源部 powersection無法被辨認"
+915,LWSSnotcal,W,"只適用於 InterfaceType=1及LoadWeighType=2
+夾持式秤重裝置未校正,檢校應在井道位置學習
+運行時進行"
+916,PowerE2Rng,S,"只適用於有 el2CEEPROM存儲空間的驅動器
+當檢測到任何一隻電源部份powersection
+EEPROM有不良數據,這故障便會被記錄
+-- 檢校後得出的數值不明確或超出驅動器指定範圍
+-- 自定的與整流器有關的數據 (如成立 )超出範圍"
+917,CPLDVerFlt,E1,"CPLD版本和HVIB或GDCBEEPROM的參數設定
+不匹配,請參閱第菜單後的附加驅動器匹配表"
+918,AROVerFlt,E1,"在最佳的 ARO系統中,初級上載器和 CPLD版本
+不匹配,初級上載器版本應是 AAA3103CAE或更
+新版本,而 CPLD必是第 9版或更新,任何不符合
+上述最佳的ARO系統的要求,這故障便會被記錄"
+919,Powerbrdmiss,S,"有一件或以上需要的電源部份插件 (Powersection
+board)丟失,它們的EEPROM反應差或沒有反應"
+920,MicroChkSum,-,保留給UltraDrive使用
+921,FPGA ChkSum,-,保留給UltraDrive使用
+922,FLASHWarn,-,保留給UltraDrive使用
+923,FPGA Warn,-,保留給UltraDrive使用
+924,MicroWar,-,保留給UltraDrive使用
+925,NoCAN-PRS,C,"要求的 PrsSignalsCAN訊息沒有收到,當這故障持續,只會容許ERO及MRO運行"
+926,CANPRSMsg,W,"檢測到CANPrsSignals終斷,可能有訊息丟失"
+927,DSP2FPGA Wrn,-,保留給UltraDrive使用
+928,DSP2FPGA Flt,-,保留給UltraDrive使用
+929,UCMP Timeout,C,"只 適 用 於InterfaceType=1 同 時JISFunction
+0/1=1
+這是因為與 UCMP模塊斷開或 UCMP與 CAN通訊
+出現故障"
+930,PRSTrnsSkip,W,"檢 測 到 有 位 置 參 考 PRS 被 忽 略 , 假 如 有 CAN
+PrsSignalmsg丟失或有感應器訊號延遲或次序錯誤,這故障便會被記錄"
